@@ -12,7 +12,7 @@ Install the latest qemu from your distros package manager.
 
 Ubuntu:
 ```
-sudo apt-get install qemu qemu-arm qemu-arm-static qemu-user qemu-user-static
+sudo apt-get install qemu qemu-system-arm qemu-user qemu-user-static
 ```
 
 OpenSUSE:
