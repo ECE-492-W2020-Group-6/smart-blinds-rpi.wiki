@@ -4,7 +4,7 @@ Docker has a new experimental cli plugin called [buildx](https://github.com/dock
 
 # Configuring Dependencies
 
-Note these intructions won't work in WSL (see this [article](https://askubuntu.com/questions/1049852/how-to-solve-system-has-not-been-booted-with-systemd-as-init-system-pid-1) for why). So go to the Windows installation instructions in this Wiki, follow them, and then use git bash to run the bash scripts.
+Note these instructions won't work in WSL (see this [article](https://askubuntu.com/questions/1049852/how-to-solve-system-has-not-been-booted-with-systemd-as-init-system-pid-1) for why). So go to the Windows installation instructions in this Wiki, follow them, and then use git bash to run the bash scripts.
 
 ## Linux
 
